@@ -230,4 +230,4 @@ print(f"L^2 _0 = {vP0[0]}\nL^2 _1 = {vP1[0]}")
 
 dP = matrixProduct(vP0[1],matrixTrans(vP1[1]))
 
-print(f"cos = {vP0[0]/Ltwo(dP[0])}")
+print(f"cos(theta) = {vP0[0]/Ltwo(dP[0])}")
