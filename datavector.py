@@ -193,7 +193,8 @@ for a in bravoVar[0]:
     bravo.append(a)
 
 for b in bravoIVar[0]:
-    bravo.append(b)
+    if not(b in bravo):
+        bravo.append(b)
 
 def val(array,text):
 
