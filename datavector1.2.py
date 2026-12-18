@@ -194,6 +194,8 @@ bravo = []
 for a in bravoVar[0]:
     bravo.append(a)
 
+print(f"size of vocabulary: {len(bravo)}")
+
 #for b in bravoIVar[0]:
 #    if not(b in bravo):
 #        bravo.append(b)
@@ -201,6 +203,8 @@ for a in bravoVar[0]:
 def val(array,text):
 
     vectors = textVector(array,text)
+
+    print(f"lexical groups: {len(vectors)}")
     
     if len(vectors) == 1:
         L = Ltwo(vectors[0])
@@ -256,4 +260,6 @@ vP1 = val(bravo,independentVar)
 
 print(f"L^2 _0 = {vP0[1]}\nL^2 _1 = {vP1[1]}")
 
-print(f"{vP0[0] - vP1[0]}")
+print(f"theta _0 = {vP0[0]}\ntheta _1 = {vP1[0]}")
+
+print(f"theta = {vP0[0] - vP1[0]}")
