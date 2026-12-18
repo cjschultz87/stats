@@ -194,9 +194,9 @@ bravo = []
 for a in bravoVar[0]:
     bravo.append(a)
 
-for b in bravoIVar[0]:
-    if not(b in bravo):
-        bravo.append(b)
+#for b in bravoIVar[0]:
+#    if not(b in bravo):
+#        bravo.append(b)
 
 print(f"size of vocabulary: {len(bravo)}")
 
